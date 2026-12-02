@@ -1,0 +1,32 @@
+{
+  "claudeBin": "claude",
+  "model": null,
+  "runsDir": "~/loop-lab-runs",
+  "reps": 3,
+  "arms": [
+    "oneshot",
+    "loop",
+    "guarded"
+  ],
+  "seed": 42,
+  "caps": {
+    "globalCostUsd": 4,
+    "globalWallMinutes": 120,
+    "runCostUsd": 2,
+    "runWallMinutes": 15,
+    "callWallMinutes": 8,
+    "maxTurnsPerCall": 30,
+    "loopMaxIterations": 6,
+    "loopNoProgressIterations": 2
+  },
+  "allowedTools": [
+    "Read",
+    "Edit",
+    "Write",
+    "Glob",
+    "Grep",
+    "Bash(node:*)",
+    "Bash(npm test:*)"
+  ],
+  "extraClaudeArgs": []
+}
